@@ -1,6 +1,6 @@
 {
   "canonical": {
-    "releaseCommit": "315450135d4a94d917baf749cb14a6cf736cfbfe",
+    "releaseCommit": "24fea66a4f4f57dc36a080bbd4ff126f124f1585",
     "implementationRepository": "https://github.com/beepboop2025/liquilens-undertow",
     "listingRepository": "https://github.com/beepboop2025/undertow-mcp"
   },

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "releaseCommit": "315450135d4a94d917baf749cb14a6cf736cfbfe",
+  "releaseCommit": "24fea66a4f4f57dc36a080bbd4ff126f124f1585",
   "implementationRepository": "https://github.com/beepboop2025/liquilens-undertow",
-  "contractSha256": "3e6608508503bcfc2ee17065c60dc5cdca5d3a7d48966956ff9f1af56af5b648",
+  "contractSha256": "6ec0ee3a9889f8d3961d8b1aa14c42a079e1f89e953d91d34b21d434489ca8c3",
   "artifacts": {
     "deploy/hetzner/undertow-mcp/undertow_mcp.py": {
-      "sha256": "01d5cdab51feed4f6613693299d618cf8ba0b795b24ba5f4dd49163cfdc3c729"
+      "sha256": "a6c5d6a730402bb5d8d0409f44078564df791f8e1ab378d43cc7a136ab66c414"
     },
     "server.json": {
       "sha256": "26d0fe9df52699bc6420cb28c92438442fc80d5d79295690d43ce497ac59a357"
