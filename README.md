@@ -1,5 +1,7 @@
 # LiquiLens Undertow MCP: market liquidity and exit-cost tools
 
+[![Nine markets and the money market on one clock, one column a day since 16 July 2026: where each was strained, normal or without a rating on the day it was published, and the reason of each marked day](https://liquilens-undertow.com/record.svg)](https://liquilens-undertow.com/)
+
 ## Connect and ask one question
 
 Hosted Streamable HTTP MCP; no local server or API key for public read-only tools.
