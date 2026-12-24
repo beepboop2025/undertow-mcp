@@ -221,9 +221,10 @@ The Agent tier ($99/mo) and the Desk tier ($199/mo) unlock the eight subscriber 
 [open its Telegram Stars invoice](https://t.me/undertow_LiquiLens_bot?start=buy_agent)
 or send `/subscribe agent` to the [Telegram bot](https://t.me/undertow_LiquiLens_bot);
 it is active the moment the payment lands. [Desk](https://t.me/undertow_LiquiLens_bot?start=buy_desk)
-is above Telegram's Stars cap and sells by invoice, paid by UPI or bank transfer; the
-bot lists any other route it can take. Then send `/agent` to the bot to mint a bearer
-token:
+is 10,000 Stars a month there, the most a Stars subscription can charge. Outside
+Telegram it is sold by a US$ invoice,
+[paid by card or bank wire](https://liquilens-undertow.com/access/#plans). Then send
+`/agent` to the bot to mint a bearer token:
 
 ```json
 {
