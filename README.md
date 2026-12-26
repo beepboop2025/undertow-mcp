@@ -99,7 +99,7 @@ uv run --locked undertow-mcp
 
 A Claude Desktop configuration can use `uv` as its command and
 `["run", "--directory", "/absolute/path/to/undertow-mcp", "--locked", "undertow-mcp"]`
-as its arguments. The stdio adapter exposes only the 16 anonymous tools and
+as its arguments. The stdio adapter exposes only the public tools and
 three prompts; subscriber access uses the direct hosted URL instead.
 
 For Docker and Glama's container build:
@@ -175,7 +175,7 @@ The [crypto agent kit](https://liquilens-undertow.com/crypto/undertow-crypto-kit
 | `liquidity_tiers` | A liquidity tier per market segment (UST, IG, HY, equities, ETF, FX, China basin, crypto) with the funding-stress overlay | free |
 | `market_corpus_context` | Seiche corpus counts, rights and clocks, with bounded metadata pages; retrieval is not source-observation freshness | free |
 | `research_network` | Bounded Palimpsest and Seiche research discovery with source clocks, availability and no blended score | free |
-| `sealed_record` | The sealed forward-calls record, hash-chained and signed before outcomes, misses kept | free |
+| `sealed_record` | The record of Undertow's calls and their outcomes, hash-chained, misses kept. The seals show that nothing has been changed since 27 July 2026, not that a call was written before its outcome | free |
 | `tide_clock` | Clock-phase liquidity map and exit-cost-by-phase for BTC or ETH perpetuals | subscriber |
 | `trade_safety_exit_context` | Exact-rung BTC/USD sell context with request, PIT, rights, clock and depth checks; unavailable inputs remain unavailable, never order clearance | free |
 | `unwind_stress` | Full institutional unwind and forced-sale stress pack | subscriber |
@@ -202,13 +202,17 @@ cash pressure, Cushing and benchmark structure, call Seiche's public
 ## Limitations
 
 - **PARTIAL is not calm.** A publishable segment needs enough qualifying measures and a passing replay. The response preserves the exact counts and withheld-score reason; qualifying measures alone do not imply a score.
-- **Exit costs are estimates**, interpolated from published quote depth at the 1% and
-  2% bands. Never a book walk. The snapshot refreshes roughly hourly, so it is a
-  snapshot and not a real-time feed.
+- **Exit costs are not executable quotes.** A cost is what selling the stated size into a
+  venue's recorded hourly order book would have cost, or a labelled estimate from its depth
+  where that is not recorded. The snapshot refreshes roughly hourly, so it is a snapshot and
+  not a real-time feed.
 - **Crypto measures are still accruing**, so the board has not earned a crypto stress
   percentile and you should never quote one from it.
-- **The sealed record includes misses.** Calls are hash-chained and signed before
-  their outcomes are knowable, then scored against the point-in-time board.
+- **The record keeps its misses.** A call is written down with the limit that decides it
+  and the day it falls due, and the board of that day decides it. The first outside seal is
+  of 27 July 2026, two days after the last of the July calls fell due. The seals show that
+  the record has not been changed since then. They do not show that the calls were written
+  before the outcome. See [the calls and their outcomes](https://liquilens-undertow.com/research#record).
 - **Commodity execution is a declared coverage gap.** Ballast is useful upstream
   context from Seiche, not a depth ladder and not an Undertow exit-cost estimate.
 
